@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Smart Grains</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-wheat-awn"></i> Smart Grains
+                </a>
+                <div class="mobile-menu-btn" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="buynow.html" class="btn btn-primary"
+                    style="display: none; @media(min-width:769px){display:inline-block;}">Buy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Harvest</h1>
+            <p>Fresh, Clean, and Affordable</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="grid">
+                <!-- Product 1 -->
+                <div class="card">
+                    <img src="assets/images/rice.png" alt="Premium Rice" class="card-img">
+                    <div class="card-body">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <h3 class="card-title" style="margin-bottom: 0;">Premium Rice</h3>
+                            <span
+                                style="background: var(--color-primary-light); color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem;">Top
+                                Seller</span>
+                        </div>
+                        <p class="card-text">Stone-free, polished white rice. Essential for every household.</p>
+                        <ul style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.9rem;">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                50kg, 25kg, 10kg Available</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                Locally Sourced</li>
+                        </ul>
+                        <a href="buynow.html" class="btn btn-primary" style="width: 100%; text-align: center;">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="card">
+                    <img src="assets/images/beans.png" alt="Brown Beans" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Brown Beans</h3>
+                        <p class="card-text">Nutritious and clean brown beans, free from weevils.</p>
+                        <ul style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.9rem;">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                High Protein</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                Hand Picked</li>
+                        </ul>
+                        <a href="buynow.html" class="btn btn-primary" style="width: 100%; text-align: center;">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="card">
+                    <img src="assets/images/maize.png" alt="Yellow Maize" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Yellow Maize</h3>
+                        <p class="card-text">Dried yellow maize, perfect for industrial or home use.</p>
+                        <ul style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.9rem;">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                Fully Dried</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                                Golden Color</li>
+                        </ul>
+                        <a href="buynow.html" class="btn btn-primary" style="width: 100%; text-align: center;">Order
+                            Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: 4rem; text-align: center; background: white; padding: 3rem; border-radius: 12px; box-shadow: var(--shadow-sm);">
+                <h2>Bulk Orders?</h2>
+                <p style="margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">We offer
+                    special rates for restaurants, hotels, and large events. Contact us to discuss your requirements.
+                </p>
+                <a href="contact.html" class="btn btn-accent">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-wheat-awn" style="color: var(--color-accent);"></i> Smart Grains
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Providing high-quality grains to Northern Nigeria and
+                        beyond.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> GRA Zaria, Kaduna State</li>
+                        <li><i class="fa-solid fa-user"></i> Muhammd Sajjad Tahir</li>
+                        <li><i class="fa-solid fa-phone"></i> +234 800 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Smart Grains. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>

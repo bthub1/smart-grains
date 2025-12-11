@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Now - Smart Grains</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-wheat-awn"></i> Smart Grains
+                </a>
+                <div class="mobile-menu-btn" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="buynow.html" class="btn btn-primary"
+                    style="display: none; @media(min-width:769px){display:inline-block;}">Buy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="coming-soon">
+        <div class="container">
+            <i class="fa-solid fa-clock"></i>
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Coming Soon</h1>
+            <p
+                style="font-size: 1.25rem; color: var(--color-text-muted); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                We are currently building our online ordering system to serve you better. In the meantime, please check
+                our products or contact us directly to place an order.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="products.html" class="btn btn-primary">View Products</a>
+                <a href="contact.html" class="btn btn-accent">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-wheat-awn" style="color: var(--color-accent);"></i> Smart Grains
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Providing high-quality grains to Northern Nigeria and
+                        beyond.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> GRA Zaria, Kaduna State</li>
+                        <li><i class="fa-solid fa-user"></i> Muhammd Sajjad Tahir</li>
+                        <li><i class="fa-solid fa-phone"></i> +234 800 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Smart Grains. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
